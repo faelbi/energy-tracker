@@ -8,13 +8,7 @@ title: Energy Tracker – Privacy Policy / Datenschutzerklärung
 
 *Last updated: 06.12.2026*
 
-## Who is responsible
-Energy Tracker is developed and published by:
 
-**Christoph Felber**
-Unterdambach 32
-3051 St Christophen
-Email: waelbslife@gmail.com
 
 ## Summary
 Energy Tracker does **not collect, transmit or share any personal data**. Everything you enter stays on your device.
@@ -57,13 +51,6 @@ If the app's handling of data changes, for example if a sync feature is added, t
 
 *Stand: 06.12.26*
 
-## Verantwortlicher
-Energy Tracker wird entwickelt und angeboten von:
-
-**Christoph Felber**
-Unterdambach 32
-3051 St Christophen
-Email: waelbslife@gmail.com
 
 ## Kurzfassung
 Energy Tracker **erhebt, überträgt und teilt keine personenbezogenen Daten**. Alles, was du eingibst, bleibt auf deinem Gerät.
@@ -97,3 +84,11 @@ Die App erhebt wissentlich keinerlei Daten, auch nicht von Kindern.
 
 ## Änderungen
 Ändert sich der Umgang mit Daten, etwa durch eine Sync-Funktion, wird diese Erklärung vor Veröffentlichung der Änderung angepasst. Das Datum oben zeigt die aktuelle Fassung.
+
+## Who is responsible
+Energy Tracker is developed and published by:
+
+**Christoph Felber**
+Unterdambach 32
+3051 St Christophen
+Email: waelbslife@gmail.com
